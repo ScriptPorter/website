@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ScriptPorter | The Ultimate Translator</title>
+    <title>ScriptPorter | The Ultimate Transpiler</title>
     
     <link rel="icon" type="image/x-icon" href="icon.ico">
 
@@ -610,7 +610,7 @@
         .marquee-container::before, .marquee-container::after { content: ''; position: absolute; top: 0; width: 150px; height: 100%; z-index: 2; pointer-events: none; }
         .marquee-container::before { left: 0; background: linear-gradient(to right, var(--bg-surface) 0%, transparent 100%); }
         .marquee-container::after { right: 0; background: linear-gradient(to left, var(--bg-surface) 0%, transparent 100%); }
-        .marquee-track { display: flex; gap: 2rem; width: max-content; animation: scroll-left 35s linear infinite; }
+        .marquee-track { display: flex; gap: 2rem; width: max-content; animation: scroll-left 38s linear infinite; }
         .marquee-track:hover { animation-play-state: paused; }
 
         .marquee-card {
@@ -665,7 +665,6 @@
         .reveal.active { opacity: 1; transform: translateY(0); }
         footer { text-align: center; padding: 4rem 2rem; color: var(--text-muted); border-top: 1px solid rgba(255, 255, 255, 0.1); background: var(--bg-surface); }
         
-       
         .social-links { 
             display: flex; 
             justify-content: center; 
@@ -728,7 +727,7 @@
             <p>However, if you would like to support a great cause, we encourage you to donate to the <strong>International Rescue Committee (IRC)</strong> to help families affected by crises around the world.</p>
             <div class="modal-actions">
                 <button class="btn-cancel" id="close-modal">Maybe Later</button>
-                <a href="https://www.rescue.org/" target="_blank" class="btn-proceed" id="proceed-donate">Proceed to IRC</a>
+                <a href="https://www.rescue.org/" target="_blank" rel="noopener noreferrer" class="btn-proceed" id="proceed-donate">Proceed to IRC</a>
             </div>
         </div>
     </div>
@@ -761,22 +760,19 @@
     <section class="hero reveal">
         <img src="logo.png" alt="ScriptPorter Engine" class="hero-logo" onerror="this.style.display='none'">
         
-        <div class="hero-badge">THE ULTIMATE TRANSPILER</div>
+        <div class="hero-badge">VERSION 2.0</div>
         <h1>Logic First.<br>Code Next.</h1>
-        <p>ScriptPorter is a multi-language transpiler, that works completely offline. It defines Unilang, a programming language with an easy to learn syntax. Write your application logic once in Unilang and instantly generate production-ready code for 10 different programming environments.</p>
+        <p>ScriptPorter is a multi-language transpiler that works completely offline. Write your application logic once in Unilang's clean, easy-to-learn syntax and generate ready-to-run code for 11 different programming environments from a modern desktop editor.</p>
 
         <div style="margin-top: 2rem;">
-            <a href="download.html" class="btn-download" style="padding: 1rem 2.5rem; font-size: 1.1rem; margin-right: 1rem;">Get ScriptPorter V 1.0</a>
+            <a href="download.html" class="btn-download" style="padding: 1rem 2.5rem; font-size: 1.1rem;">Get ScriptPorter v2.0</a>
         </div>
     </section>
 
     <section class="showcase reverse reveal">
         <div class="showcase-content">
             <h2>The Power of ScriptPorter Unilang</h2>
-            <p>Unilang is a clean, easy-to-read programming language designed specifically for expressing pure logic and algorithms,making it exceptionally easy to learn and understand. Rather than running as an executable program on its own, it acts as a universal blueprint for your software's core rules.
-By drafting your ideas in Unilang's straightforward, pseudocode-like format, you can focus entirely on problem-solving and structuring data without getting distracted by complex formatting rules. 
-Once your blueprint is complete, the ScriptPorter engine simply reads it and translates your concepts into the exact, ready-to-use code in the target language
-</p>
+            <p>Unilang is a clean, easy-to-read programming language designed specifically for expressing pure logic and algorithms, making it exceptionally easy to learn and understand. Rather than forcing you to fight language-specific boilerplate, it acts as a universal blueprint for your software's core rules. By drafting your ideas in Unilang's straightforward format—assisted by smart indentation and a right-click Create menu—you can focus entirely on problem-solving and then translate your blueprint into clean target code with a single click.</p>
             <a href="ScriptPorter.pdf" target="_blank" class="action-link">Read Documentation →</a>
         </div>
         <div class="showcase-visual">
@@ -787,7 +783,7 @@ Once your blueprint is complete, the ScriptPorter engine simply reads it and tra
     <section class="showcase reveal">
         <div class="showcase-content">
             <h2>Supports industry-leading languages</h2>
-            <p>ScriptPorter seamlessly translates your Unilang code into the industry's most popular programming languages such as Python, Java, JavaScript,etc. Supports 10 programming languages</p>
+            <p>ScriptPorter v2.0 seamlessly translates your Unilang code into 11 popular programming and scripting languages, including Python, Java, JavaScript, C#, PHP, Ruby, Kotlin, Dart, Groovy, Lua, and PowerShell.</p>
         </div>
         <div class="showcase-visual">
             <img src="2.jpg" alt="Supported Languages">
@@ -800,17 +796,17 @@ Once your blueprint is complete, the ScriptPorter engine simply reads it and tra
             <div class="step-card">
                 <span class="step-number">1</span>
                 <h3>Draft in Unilang</h3>
-                <p>Write your core algorithms in our custom DSL, Unilang. It feels just like writing intuitive pseudocode, stripping away the friction of standard syntax.</p>
+                <p>Write your core algorithms in ScriptPorter Unilang. The editor includes smart auto-indentation, right-click Create snippets, and the built-in Getting Started Q&amp;A guide.</p>
             </div>
             <div class="step-card">
                 <span class="step-number">2</span>
                 <h3>Select Target Environment</h3>
-                <p>Choose from 10 supported high-level languages, from backend architectures like PHP and Java to scripting environments like Lua and Python.</p>
+                <p>Choose from 11 supported languages: Python, Java, JavaScript, C#, PHP, Ruby, Kotlin, Dart, Lua, Groovy, and PowerShell.</p>
             </div>
             <div class="step-card">
                 <span class="step-number">3</span>
-                <h3>Generate Native Source Code</h3>
-                <p>The engine processes your Unilang blueprint to generate clean, production-ready code for your target environment.</p>
+                <h3>Translate &amp; Export (F5)</h3>
+                <p>Click 'Translate' to generate executable code in the target language.</p>
             </div>
         </div>
     </section>
@@ -821,23 +817,23 @@ Once your blueprint is complete, the ScriptPorter engine simply reads it and tra
         <div class="carousel-container" id="swipe-container">
             <div class="carousel-slide active">
                 <div class="carousel-icon">⚡</div>
-                <h3>Real-Time Translation</h3>
-                <p>No waiting for loaders. As you type Unilang code on the left, the engine instantly generates the target language on the right with zero lag.</p>
-            </div>
-            <div class="carousel-slide">
-                <div class="carousel-icon">🚀</div>
-                <h3>High Performance Engine</h3>
-                <p>Powered by the .NET runtime, ScriptPorter engine translates thousands of lines per second without breaking a sweat.</p>
+                <h3>On-Demand Translation</h3>
+                <p>Write freely without premature error interruptions while typing. When you're ready, click 'Translate' to generate clean target code in milliseconds.</p>
             </div>
             <div class="carousel-slide">
                 <div class="carousel-icon">🛡️</div>
-                <h3>Live Syntax Validation</h3>
-                <p>Syntax errors and lexical faults are caught in real-time. Built-in listeners highlight your mistakes instantly, ensuring only valid logic is compiled.</p>
+                <h3>Diagnostics &amp; Warnings</h3>
+                <p>Syntax errors and cross-language portability warnings appear in a dedicated Diagnostics panel so you catch issues clearly before running your generated code.</p>
+            </div>
+            <div class="carousel-slide">
+                <div class="carousel-icon">✨</div>
+                <h3>Smart Editor &amp; Built-in Guide</h3>
+                <p>Includes smart indentation, a right-click Create menu for loops, functions, and classes, Dark &amp; Light themes, and a Getting Started guide panel.</p>
             </div>
             <div class="carousel-slide">
                 <div class="carousel-icon">📦</div>
-                <h3>Self-Contained Executable</h3>
-                <p>No external dependencies or frameworks to install. Everything you need is packed into a single, highly optimized desktop executable.</p>
+                <h3>Self-Contained Desktop App</h3>
+                <p>No external dependencies or runtimes to install. Everything is bundled into a single standalone Windows application with native .unilang file support.</p>
             </div>
         </div>
         
@@ -852,9 +848,7 @@ Once your blueprint is complete, the ScriptPorter engine simply reads it and tra
     <section class="showcase reverse reveal">
         <div class="showcase-content">
             <h2>100% Offline.<br>Zero Dependencies.<br>Total Privacy</h2>
-            <p>Your code is your property. Unlike cloud-based AI tools, ScriptPorter operates entirely on your local machine. 
-                No internet connection required, Zero cloud processing, No API calls, and absolute security for your proprietary logic.
-            </p>
+            <p>Your code is your property. Unlike cloud-based AI tools, ScriptPorter operates entirely on your local machine. No internet connection required, zero cloud processing, no API calls, and absolute security for your proprietary logic.</p>
         </div>
         <div class="showcase-visual">
              <img src="4.jpg" alt="Offline Capabilities">
@@ -870,17 +864,17 @@ Once your blueprint is complete, the ScriptPorter engine simply reads it and tra
             </div>
             <div class="audience-card">
                 <h3>💻 Algorithm Designers</h3>
-                <p>Draft complex, universal algorithms in Unilang once, and instantly convert them to multiple target languages to benchmark performance.</p>
+                <p>Draft complex, universal algorithms in ScriptPorter Unilang once, and instantly convert them to multiple target languages to compare structure and performance.</p>
             </div>
             <div class="audience-card">
                 <h3>📱 Cross-Platform Devs</h3>
-                <p>Write your core business logic once, export to Dart for your Flutter app, Kotlin for Android, and PHP for your server.</p>
+                <p>Write your core business logic once, and export to your desired platform.</p>
             </div>
         </div>
     </section>
 
     <section class="marquee-section reveal">
-        <h2>10 Target Languages.</h2>
+        <h2>11 Target Languages.</h2>
         <p>Instantly map your logic to industry-standard languages.</p>
         
         <div class="marquee-container">
@@ -925,6 +919,10 @@ Once your blueprint is complete, the ScriptPorter engine simply reads it and tra
                     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ruby/ruby-original.svg" alt="Ruby Logo">
                     <h3>Ruby</h3>
                 </div>
+                <div class="marquee-card">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/powershell/powershell-original.svg" alt="PowerShell Logo">
+                    <h3>PowerShell</h3>
+                </div>
 
                 <div class="marquee-card">
                     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python Logo">
@@ -966,68 +964,73 @@ Once your blueprint is complete, the ScriptPorter engine simply reads it and tra
                     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ruby/ruby-original.svg" alt="Ruby Logo">
                     <h3>Ruby</h3>
                 </div>
+                <div class="marquee-card">
+                    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/powershell/powershell-original.svg" alt="PowerShell Logo">
+                    <h3>PowerShell</h3>
+                </div>
             </div>
         </div>
     </section>
 
     <section class="faq-section reveal">
         <h2>Frequently Asked Questions</h2>
+
+        <details>
+            <summary>What's new in ScriptPorter v2.0?</summary>
+            <p>ScriptPorter v2.0 adds PowerShell support (bringing the total to 11 target languages), upgrades the engine, introduces on-demand translation with a dedicated Diagnostics panel, and refreshes the desktop workspace with Dark/Light themes, smart auto-indentation, a right-click Create snippet menu, and a dedicated Getting Started guide panel.</p>
+        </details>
         
         <details>
             <summary>How does a "Transpiler" differ from a Compiler?</summary>
-            <p>A standard compiler translates high-level code into low-level machine code or bytecode. A transpiler (source-to-source compiler) translates code from one high-level language into another. ScriptPorter takes Unilang source code and outputs valid syntax for languages like Python or Java.</p>
+            <p>A standard compiler translates high-level code into low-level machine code or bytecode. A transpiler (source-to-source compiler) translates code from one high-level language into another. ScriptPorter takes Unilang source code and outputs valid syntax for 11 target languages like Python, Java, C#, or PowerShell.</p>
         </details>
         
         <details>
             <summary>Is Unilang an executable programming language?</summary>
-            <p>In this transpiler, Unilang is a Domain-Specific Language (DSL) built purely as an intermediate step. It acts as a universal logic blueprint. You draft your algorithm in Unilang, and then use ScriptPorter to generate the actual executable code for your target environment. However you can download and use Unilang programming langauge from our website (Click 'Get Unilang').</p>
+            <p>In this transpiler, Unilang is a Domain-Specific Language (DSL) built as an intermediate step and universal logic blueprint. You draft your algorithm in Unilang and use ScriptPorter to generate the target code. If you also want complete features of ScriptPorter Unilang Version 2 and run Unilang programs directly, you can download ScriptPorter Unilang from our website (click 'Get Unilang').</p>
         </details>
         
         <details>
             <summary>Do I need an internet connection?</summary>
-            <p>Not at all. ScriptPorter is 100% offline. The translation engine, lexer, and parser are completely self-contained within the desktop application. You can transpile scripts forever while completely offline.</p>
+            <p>Not at all. ScriptPorter is 100% offline. The translation engine is completely self-contained within the desktop application. You can transpile scripts forever while completely offline.</p>
         </details>
 
         <details>
             <summary>What operating systems are supported?</summary>
-            <p>ScriptPorter version 1 supports windows 10 and 11 64-bit edition</p>
+            <p>ScriptPorter version 2.0 supports Windows 10 and Windows 11 (64-bit).</p>
         </details>
     </section>
 
     <section id="about" class="about-section reveal">
         <h2>About ScriptPorter</h2>
-        <p>ScriptPorter was born from a simple idea: developers shouldn't have to rewrite the same core logic every time they switch to a new framework. Our mission is to bridge the gap between abstract logic and platform-specific syntax, creating a universal standard for cross-platform program design.</p>
+        <p>ScriptPorter was born from a simple idea: developers shouldn't have to rewrite the same core logic every time they switch to a new language or framework. Our mission is to bridge the gap between abstract logic and platform-specific syntax, creating a universal standard for cross-platform program design.</p>
         <br><br>
-        
     </section>
 
     <footer>
         <div class="social-links">
-            
-            <a href="mailto:scriptporter@gmail.com" title="Gmail" target="_blank" class="social-link-item">
+            <a href="mailto:scriptporter@gmail.com" title="Gmail" target="_blank" rel="noopener noreferrer" class="social-link-item">
                 <svg class="social-icon" viewBox="0 0 24 24"><path d="M20 4H4C2.9 4 2.01 4.9 2.01 6L2 18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6C22 4.9 21.1 4 20 4ZM20 18H4V8L12 13L20 8V18ZM12 11L4 6H20L12 11Z"/></svg>
                 <span>scriptporter@gmail.com</span>
             </a>
-            <a href="https://x.com/ScriptPorter" title="X (Twitter)" target="_blank" class="social-link-item">
+            <a href="https://x.com/ScriptPorter" title="X (Twitter)" target="_blank" rel="noopener noreferrer" class="social-link-item">
                 <svg class="social-icon" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
                 <span>ScriptPorter</span>
             </a>
-            <a href="https://www.instagram.com/scriptporter" title="Instagram" target="_blank" class="social-link-item">
+            <a href="https://www.instagram.com/scriptporter" title="Instagram" target="_blank" rel="noopener noreferrer" class="social-link-item">
                 <svg class="social-icon" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
                 <span>scriptporter</span>
             </a>
-            <a href="https://www.youtube.com/@ScriptPorter" title="YouTube" target="_blank" class="social-link-item">
+            <a href="https://www.youtube.com/@ScriptPorter" title="YouTube" target="_blank" rel="noopener noreferrer" class="social-link-item">
                 <svg class="social-icon" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
                 <span>ScriptPorter</span>
             </a>
-
             <a href="https://apps.microsoft.com/search/publisher?name=ScriptPorter" title="Microsoft Store" target="_blank" rel="noopener noreferrer" class="social-link-item">
                 <svg class="social-icon" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M17 6V5c0-2.76-2.24-5-5-5S7 2.24 7 5v1H2v15c0 1.66 1.34 3 3 3h14c1.66 0 3-1.34 3-3V6h-5zM9 5c0-1.66 1.34-3 3-3s3 1.34 3 3v1H9V5zm2.5 9.5h-4v-4h4v4zm5 0h-4v-4h4v4zm-5 5h-4v-4h4v4zm5 0h-4v-4h4v4z"/></svg>
                 <span>ScriptPorter</span>
             </a>
-
         </div>
-        <p>copyright &copy; 2026 ScriptPorter
+        <p>Copyright &copy; 2026 ScriptPorter</p>
     </footer>
 
     <script>
@@ -1067,8 +1070,7 @@ Once your blueprint is complete, the ScriptPorter engine simply reads it and tra
             });
            
             mobileLinks.forEach(link => {
-                link.addEventListener('click', (e) => {
-                   
+                link.addEventListener('click', () => {
                     if(!link.classList.contains('donate-trigger')) {
                         menuBtn.classList.remove('active');
                         mobileNav.classList.remove('active');
@@ -1170,7 +1172,7 @@ Once your blueprint is complete, the ScriptPorter engine simply reads it and tra
             touchEndX = e.changedTouches[0].screenX;
         }, {passive: true});
 
-        swipeContainer.addEventListener('touchend', function(e) {
+        swipeContainer.addEventListener('touchend', function() {
             if (touchEndX === 0) return; 
             handleSwipe();
             touchEndX = 0; 
