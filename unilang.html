@@ -79,7 +79,7 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            transition: opacity 0.6s ease, visibility 0.6s ease;
+            transition: opacity 0.45s ease, visibility 0.45s ease;
         }
         #page-loader.loader-hidden {
             opacity: 0;
@@ -108,8 +108,8 @@
             opacity: 0.1;
             transform: scale(0.82) rotate(0deg);
             animation:
-                uniGlowPulse 1.8s ease-in-out 2 forwards,
-                uniGlowSpin 3.6s linear 1 forwards;
+                uniGlowPulse 1.1s ease-in-out 1 forwards,
+                uniGlowSpin 1.1s linear 1 forwards;
         }
         .loader-logo-img {
             position: relative;
@@ -117,7 +117,7 @@
             width: 150px;
             height: 150px;
             object-fit: contain;
-            animation: uniLogoLight 1.8s ease-in-out 2 forwards;
+            animation: uniLogoLight 1.1s ease-in-out 1 forwards;
         }
         @keyframes uniGlowPulse {
             0%, 100% {
@@ -195,7 +195,7 @@
                 <a href="#features" class="hover:text-uni-cyan transition">Features</a>
                 <a href="#interface" class="hover:text-uni-cyan transition">Interface</a>
                 <a href="#playground" class="hover:text-uni-cyan transition">Examples</a>
-                <a href="Documentation.pdf" target="_blank" rel="noopener" class="hover:text-uni-cyan transition">Learn Unilang</a>
+                <a href="Documentation.pdf" target="_blank" rel="noopener noreferrer" class="hover:text-uni-cyan transition">Learn Unilang</a>
                 <button type="button" onclick="openDonateModal()" class="text-amber-400 hover:text-amber-300 transition cursor-pointer">Donate</button>
             </nav>
 
@@ -211,7 +211,7 @@
                 <a href="#features" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-lg hover:bg-slate-800/70 hover:text-uni-cyan transition">Features</a>
                 <a href="#interface" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-lg hover:bg-slate-800/70 hover:text-uni-cyan transition">Interface</a>
                 <a href="#playground" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-lg hover:bg-slate-800/70 hover:text-uni-cyan transition">Examples</a>
-                <a href="Documentation.pdf" target="_blank" rel="noopener" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-lg hover:bg-slate-800/70 hover:text-uni-cyan transition">Learn Unilang</a>
+                <a href="Documentation.pdf" target="_blank" rel="noopener noreferrer" onclick="closeMobileMenu()" class="px-3 py-2.5 rounded-lg hover:bg-slate-800/70 hover:text-uni-cyan transition">Learn Unilang</a>
                 <button type="button" onclick="closeMobileMenu(); openDonateModal();" class="text-left px-3 py-2.5 rounded-lg text-amber-400 hover:bg-slate-800/70 hover:text-amber-300 transition">Donate</button>
                 <div class="pt-2 mt-2 border-t border-slate-800/80">
                     <a href="https://www.scriptporter.com" onclick="closeMobileMenu()" class="block text-center px-4 py-2.5 rounded-lg text-sm font-medium text-white border border-slate-700 bg-slate-900 hover:border-uni-cyan/50 transition">
@@ -240,13 +240,13 @@
                 </p>
 
                 <div class="pt-2 flex flex-col sm:flex-row flex-wrap items-stretch sm:items-center justify-center lg:justify-start gap-3.5 sm:gap-4">
-                    <a href="https://apps.microsoft.com/detail/9n3rmtjzfl35?hl=en-US&gl=IN" target="_blank" rel="noopener" class="btn-gradient px-6 sm:px-7 py-4 rounded-xl font-semibold text-white flex items-center justify-center gap-3 shadow-xl">
+                    <a href="https://apps.microsoft.com/detail/9n3rmtjzfl35" target="_blank" rel="noopener noreferrer" class="btn-gradient px-6 sm:px-7 py-4 rounded-xl font-semibold text-white flex items-center justify-center gap-3 shadow-xl">
                         <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                             <path d="M2 3h9v9H2V3zm11 0h9v9h-9V3zM2 14h9v9H2v-9zm11 0h9v9h-9v-9z"/>
                         </svg>
                         <span>Get it on Microsoft Store</span>
                     </a>
-                    <a href="Documentation.pdf" target="_blank" rel="noopener" class="px-6 py-4 rounded-xl font-semibold text-slate-200 bg-slate-900/90 border border-slate-700 hover:border-uni-cyan/50 hover:text-white transition flex items-center justify-center gap-2">
+                    <a href="Documentation.pdf" target="_blank" rel="noopener noreferrer" class="px-6 py-4 rounded-xl font-semibold text-slate-200 bg-slate-900/90 border border-slate-700 hover:border-uni-cyan/50 hover:text-white transition flex items-center justify-center gap-2">
                         <span>Read Documentation</span>
                         <svg class="w-4 h-4 text-uni-cyan shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
                     </a>
@@ -426,7 +426,7 @@
                     <div class="text-xs font-mono uppercase tracking-wider text-emerald-400 mb-2">Comfortable Coding</div>
                     <h3 class="text-base font-bold text-white mb-1.5">Themes &amp; Smart Editing</h3>
                     <p class="text-sm text-slate-400 leading-relaxed">
-                        Switch between <strong class="text-slate-200">Dark and Light</strong> themes anytime.
+                        Switch between <strong class="text-slate-200">Dark and Light</strong> themes anytime, and code faster with built-in auto-closing brackets and smart indentation.
                     </p>
                 </div>
             </div>
@@ -462,7 +462,7 @@
                         <button onclick="runCurrentExample()" class="bg-[#2F855A] hover:bg-[#38A169] text-white text-xs font-semibold px-3 sm:px-3.5 py-1.5 rounded transition flex items-center gap-1.5">
                             <span>▶ Run (F5)</span>
                         </button>
-                        <span class="hidden xs:inline-block sm:inline-block bg-[#3A4252] text-[#718096] text-xs font-semibold px-3 py-1.5 rounded select-none">⏹ Terminate</span>
+                        <span class="hidden sm:inline-block bg-[#3A4252] text-[#718096] text-xs font-semibold px-3 py-1.5 rounded select-none">⏹ Terminate</span>
                     </div>
                 </div>
 
@@ -492,7 +492,7 @@
             </div>
 
             <div class="mt-8 flex justify-center">
-                <a href="Sample.pdf" target="_blank" rel="noopener" class="inline-flex items-center gap-2.5 px-6 py-3 rounded-xl font-semibold text-sm text-uni-cyan bg-slate-900/90 border border-uni-cyan/30 hover:border-uni-cyan hover:bg-uni-cyan/10 transition shadow-lg">
+                <a href="Sample.pdf" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 px-6 py-3 rounded-xl font-semibold text-sm text-uni-cyan bg-slate-900/90 border border-uni-cyan/30 hover:border-uni-cyan hover:bg-uni-cyan/10 transition shadow-lg">
                     <span>Explore More Examples</span>
                     <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
                 </a>
@@ -517,13 +517,13 @@
                         <img src="uni-icon.ico" alt="Unilang Installer Icon" class="w-16 h-16 mb-4">
                         <div class="text-sm font-bold text-white">ScriptPorter Unilang</div>
                         <div class="text-xs text-slate-400 mb-5">Version 2.0.0 • Windows x64</div>
-                        <a href="https://apps.microsoft.com/detail/9n3rmtjzfl35?hl=en-US&gl=IN" target="_blank" rel="noopener" class="w-full btn-gradient py-3.5 px-4 rounded-xl font-semibold text-sm text-white shadow-lg flex items-center justify-center gap-2">
+                        <a href="https://apps.microsoft.com/detail/9n3rmtjzfl35" target="_blank" rel="noopener noreferrer" class="w-full btn-gradient py-3.5 px-4 rounded-xl font-semibold text-sm text-white shadow-lg flex items-center justify-center gap-2">
                             <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                                 <path d="M2 3h9v9H2V3zm11 0h9v9h-9V3zM2 14h9v9H2v-9zm11 0h9v9h-9v-9z"/>
                             </svg>
                             <span>Get it on Microsoft Store</span>
                         </a>
-                        <a href="Documentation.pdf" target="_blank" rel="noopener" class="mt-3 text-xs text-uni-cyan hover:underline">
+                        <a href="Documentation.pdf" target="_blank" rel="noopener noreferrer" class="mt-3 text-xs text-uni-cyan hover:underline">
                             Download Documentation (PDF)
                         </a>
                     </div>
@@ -544,25 +544,25 @@
 
             <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-3 text-xs">
                 <a href="https://www.scriptporter.com" class="hover:text-uni-cyan transition">Get ScriptPorter</a>
-                <a href="Documentation.pdf" target="_blank" rel="noopener" class="hover:text-uni-cyan transition">Documentation</a>
-                <a href="Sample.pdf" target="_blank" rel="noopener" class="hover:text-uni-cyan transition">Sample Programs</a>
+                <a href="Documentation.pdf" target="_blank" rel="noopener noreferrer" class="hover:text-uni-cyan transition">Documentation</a>
+                <a href="Sample.pdf" target="_blank" rel="noopener noreferrer" class="hover:text-uni-cyan transition">Sample Programs</a>
                 <a href="mailto:scriptporter@gmail.com" class="hover:text-uni-cyan transition">Contact</a>
                 <button type="button" onclick="openDonateModal()" class="text-amber-400 hover:text-amber-300 font-medium transition cursor-pointer">Donate</button>
 
                 <div class="flex items-center gap-4 pl-2 border-l border-slate-800">
-                    <a href="https://www.youtube.com/@ScriptPorter" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube" class="text-slate-400 hover:text-red-500 transition">
+                    <a href="https://www.youtube.com/@ScriptPorter" target="_blank" rel="noopener noreferrer" aria-label="YouTube" title="YouTube" class="text-slate-400 hover:text-red-500 transition">
                         <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                             <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
                         </svg>
                     </a>
 
-                    <a href="https://x.com/ScriptPorter" target="_blank" rel="noopener" aria-label="X" title="X (@ScriptPorter)" class="text-slate-400 hover:text-white transition">
+                    <a href="https://x.com/ScriptPorter" target="_blank" rel="noopener noreferrer" aria-label="X" title="X (@ScriptPorter)" class="text-slate-400 hover:text-white transition">
                         <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                             <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
                         </svg>
                     </a>
 
-                    <a href="https://www.instagram.com/scriptporter" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram" class="text-slate-400 hover:text-pink-400 transition">
+                    <a href="https://www.instagram.com/scriptporter" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram" class="text-slate-400 hover:text-pink-400 transition">
                         <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                             <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/>
                         </svg>
@@ -611,7 +611,7 @@
                 <a
                     href="https://www.rescue.org/"
                     target="_blank"
-                    rel="noopener"
+                    rel="noopener noreferrer"
                     onclick="closeDonateModal()"
                     class="w-full sm:w-auto px-7 py-3 rounded-full text-sm font-semibold text-white bg-[#1D6CFF] hover:bg-[#317BFF] irc-btn-glow transition text-center"
                 >
@@ -678,36 +678,27 @@ Positive number`
 5`
             },
             functions: {
-                code: `sum<-{
+                code: `sum <- {
+    -> a + b
+} <- a, b
 
-      ->a+b
-
-   }<-a,b
-
-
-(sum:5,10)`,
+(sum: 5, 10)`,
                 output: `15`
             },
             class: {
-                code: `Person<-[
+                code: `Person <- [
+    Name = "NA"
+    Age = 0
 
-    Name="NA"
-    Age=0
-
-
-    Display<-{
-
-        ->"Name:",this.Name
-        ->"Age:",this.Age
+    Display <- {
+        -> "Name:", this.Name
+        -> "Age:", this.Age
     }
-
 ]
 
-p=Person()
-
-p.Name="ScriptPorter"
-p.Age=1
-
+p = Person()
+p.Name = "ScriptPorter"
+p.Age = 1
 p.(Display)`,
                 output: `Name: ScriptPorter
 Age: 1`
@@ -827,7 +818,7 @@ Back to Unilang!`
                 dismissed = true;
                 loader.classList.add('loader-hidden');
                 document.body.style.overflow = '';
-                setTimeout(() => loader.remove(), 650);
+                setTimeout(() => loader.remove(), 500);
             }
 
             if (glowRing) {
@@ -838,7 +829,7 @@ Back to Unilang!`
                 });
             }
 
-            setTimeout(dismissLoader, 3900);
+            setTimeout(dismissLoader, 1350);
         })();
     </script>
 </body>
